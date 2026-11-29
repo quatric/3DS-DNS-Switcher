@@ -46,3 +46,11 @@ The CFG Wi-Fi block layout and CRC handling are based on LiquidFenrir's
 
 This software directly modifies the console's configured Wi-Fi blocks. Keep a
 backup of your network settings and use it at your own risk.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
