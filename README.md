@@ -54,3 +54,7 @@ backup of your network settings and use it at your own risk.
 
 - Email: quatricsoftware@gmail.com
 - Discord: https://discord.gg/GDsUqK498S
+
+---
+
+More open-source projects from [quatric software](https://quatricsoftware.com/).
